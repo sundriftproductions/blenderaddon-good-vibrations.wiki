@@ -1,6 +1,6 @@
 # Introduction
 
-**good_vibrations** is a Blender add-on that allows an animator to easily construct a 'Side to Side Vibration' as described by Richard Williams in [The Animator's Survival Kit](https://www.amazon.com/Animators-Survival-Kit-Principles-Classical/dp/086547897X).
+**Good Vibrations** is a Blender add-on that allows an animator to easily construct a 'Side to Side Vibration' as described by Richard Williams in [The Animator's Survival Kit](https://www.amazon.com/Animators-Survival-Kit-Principles-Classical/dp/086547897X).
 
 ![image](https://user-images.githubusercontent.com/11555816/183297933-8445fddf-e154-4e90-be8a-42156aa0e9fb.png)
 
